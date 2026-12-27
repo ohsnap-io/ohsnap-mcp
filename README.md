@@ -23,7 +23,7 @@ client at the endpoint below.
 | `list_monitors` | Yes | Lists monitored sites and which are down at this moment. |
 | `add_monitor` | Yes | Starts monitoring a site and can set up email alerts in the same call. |
 | `get_incidents` | Yes | Returns a site's outage history; on Pro each outage includes an AI diagnosis. |
-| `send_test_alert` | Yes | Sends a labelled test alert through every linked channel (email, SMS, WhatsApp, Slack, Telegram). |
+| `send_test_alert` | Yes | Sends a labelled test alert through every linked channel (email, SMS, WhatsApp). |
 
 Keys follow the same plan limits as the dashboard. Free covers 5 sites checked
 every 5 minutes, with email and SMS alerts. Pro is $6.99/month for up to 100
